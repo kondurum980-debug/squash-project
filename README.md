@@ -1,0 +1,2 @@
+# squash-project
+for squashing
